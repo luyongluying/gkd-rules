@@ -9,13 +9,13 @@
 **推荐（加速链接，手机实测下载稳定）：**
 
 ```text
-https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v7c-20261233.json5
+https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v8-20261234.json5
 ```
 
 **GitHub 原始链接：**
 
 ```text
-https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v7c-20261233.json5
+https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v8-20261234.json5
 ```
 
 ---
@@ -49,11 +49,11 @@ https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v7c-20261233.j
 1. 开屏广告-跳过
 2. 信息流广告-上滑划走（fastQuery 开启，1500ms 冷却，最多 2 次，上滑 78%→22% / 300ms）
 3. 广告反馈问卷-上滑
-4. 广告弹窗-关闭
+4. 广告弹窗-关闭（仅精确匹配「关闭广告 / 跳过广告」文案）
 
 **第 5 组：补充-短剧广告上滑（可单独关）**
 
-**v7c 修复：点开评论区不会再误跳**——所有抖音上滑/关闭规则都加了评论区界面排除，识别「秒后可继续看下一集 / 善语结善缘 / 条评论 / 说点什么 / 全部评论」这些文字时一律不执行动作；评论区打开时规则全部暂停，广告页照常跳过。
+**v8 修复：点开评论区不会再误跳**——排查触发记录发现 14 次误触发全部来自「广告弹窗-关闭」组里一条过宽的  规则（评论区里的关闭小按钮被误点），已删除该条，只保留「关闭广告 / 跳过广告」精确文案匹配；其余规则同时保留评论区文字排除。
 
 在保留原版手感的基础上，只补了 4 条明确广告特征：「上滑继续观看短剧」「查看详情」「了解详情」「直播间同价」，参数沿用原版（2000ms 冷却、最多 2 次、上滑 78%→22% / 300ms，不延迟、不反复重试）。
 
@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v7c-20261233.j
 
 | 文件 | 用途 |
 | --- | --- |
-| gkd-v7c-20261233.json5 | **当前主订阅文件（恢复备份基准版）** |
+| gkd-v8-20261234.json5 | **当前主订阅文件（恢复备份基准版）** |
 | gkd-v5-20261230.json5 / gkd-v4-20261229.json5 | 历史版本备份 |
 | gkd-sub.json5 / gkd.json5 / gkd.json | 同步副本 |
 | README.md | 本使用说明 |
