@@ -1,7 +1,7 @@
 {
-  "id": 20261233,
+  "id": 20261234,
   "name": "抖音黄果去广告",
-  "version": 8,
+  "version": 9,
   "globalGroups": [
     {
       "key": 1001,
@@ -173,11 +173,6 @@
               "key": 1,
               "matches": "[text=\"关闭广告\" || text=\"跳过广告\"][visibleToUser=true]",
               "excludeMatches": "[text*=\"秒后可继续看下一集\" || text*=\"善语结善缘\" || text*=\"条评论\" || text*=\"说点什么\" || text*=\"全部评论\"][visibleToUser=true]"
-            },
-            {
-              "key": 2,
-              "matches": "[desc=\"关闭\"][clickable=true][width<200][height<200]",
-              "excludeMatches": "[text*=\"秒后可继续看下一集\" || text*=\"善语结善缘\" || text*=\"条评论\" || text*=\"说点什么\" || text*=\"全部评论\"][visibleToUser=true]"
             }
           ]
         },
@@ -258,5 +253,5 @@
       ]
     }
   ],
-  "updateUrl": "https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v7c-20261233.json5"
+  "updateUrl": "https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v8-20261234.json5"
 }
