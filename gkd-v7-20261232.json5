@@ -1,0 +1,260 @@
+{
+  "id": 20261232,
+  "name": "抖音黄果去广告",
+  "version": 7,
+  "globalGroups": [
+    {
+      "key": 1001,
+      "name": "通用开屏跳过",
+      "fastQuery": true,
+      "matchTime": 12000,
+      "actionMaximum": 2,
+      "resetMatch": "app",
+      "rules": [
+        {
+          "key": 1,
+          "matches": "[desc=\"跳过\"][clickable=true]"
+        },
+        {
+          "key": 2,
+          "matches": "[text^=\"跳过\"][text.length<12][visibleToUser=true]"
+        },
+        {
+          "key": 3,
+          "matches": "[text=\"关闭广告\"][visibleToUser=true]"
+        }
+      ]
+    }
+  ],
+  "categories": [],
+  "apps": [
+    {
+      "id": "com.example.swift",
+      "name": "黄果剧场",
+      "groups": [
+        {
+          "key": 1,
+          "name": "开屏广告-跳过",
+          "fastQuery": true,
+          "matchTime": 15000,
+          "actionMaximum": 1,
+          "resetMatch": "app",
+          "rules": [
+            {
+              "key": 1,
+              "matches": "[desc=\"跳过\"][clickable=true]"
+            }
+          ]
+        },
+        {
+          "key": 2,
+          "name": "官方公告-点我知道了",
+          "actionCd": 2000,
+          "rules": [
+            {
+              "key": 1,
+              "matches": "[desc*=\"我知道了\"][clickable=true]",
+              "action": "clickCenter",
+              "position": {
+                "x": "screenWidth/2",
+                "y": "screenHeight*0.862"
+              }
+            }
+          ]
+        },
+        {
+          "key": 3,
+          "name": "会员购买页-返回",
+          "rules": [
+            {
+              "key": 1,
+              "matches": "[desc=\"确认支付\"][visibleToUser=true]",
+              "action": "back"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.ss.android.ugc.aweme",
+      "name": "抖音",
+      "groups": [
+        {
+          "key": 1,
+          "name": "开屏广告-跳过",
+          "fastQuery": true,
+          "matchTime": 15000,
+          "actionMaximum": 1,
+          "resetMatch": "app",
+          "rules": [
+            {
+              "key": 1,
+              "matches": "[text=\"跳过\"][visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "matches": "[desc=\"跳过\"][clickable=true]"
+            }
+          ]
+        },
+        {
+          "key": 2,
+          "name": "信息流广告-上滑划走",
+          "fastQuery": true,
+          "actionCd": 1500,
+          "actionMaximum": 2,
+          "resetMatch": "match",
+          "rules": [
+            {
+              "key": 1,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text^=\"1秒后可继续看下一集\" || text^=\"0秒后可继续看下一集\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "excludeMatches": "[text*=\"秒后可继续看下一集\"] || [text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]",
+              "matches": "([visibleToUser=true] > [text$=\"广告\" || text$=\"（推广）\"][vid=\"desc\" || desc=\"广告\"]) || ([text=\"广告\"][visibleToUser=true][width<300][height<150]) || ([text*=\"付费免广告\"][visibleToUser=true])"
+            }
+          ]
+        },
+        {
+          "key": 3,
+          "name": "广告反馈问卷-上滑",
+          "fastQuery": true,
+          "actionCd": 2000,
+          "actionMaximum": 1,
+          "resetMatch": "match",
+          "rules": [
+            {
+              "key": 1,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text=\"你认为这个内容是【广告】吗？\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            }
+          ]
+        },
+        {
+          "key": 4,
+          "name": "广告弹窗-关闭",
+          "rules": [
+            {
+              "key": 1,
+              "matches": "[text=\"关闭广告\" || text=\"跳过广告\"][visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "matches": "[desc=\"关闭\"][clickable=true][width<200][height<200]"
+            }
+          ]
+        },
+        {
+          "key": 5,
+          "name": "补充-短剧广告上滑（可单独关）",
+          "fastQuery": true,
+          "actionCd": 2000,
+          "actionMaximum": 2,
+          "resetMatch": "match",
+          "rules": [
+            {
+              "key": 1,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text=\"上滑继续观看短剧\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text=\"查看详情\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            },
+            {
+              "key": 3,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text=\"了解详情\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            },
+            {
+              "key": 4,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text*=\"直播间同价\"][visibleToUser=true]",
+              "excludeMatches": "[text=\"善语结善缘，恶言伤人心\" || text*=\"条评论\" || text=\"全部评论\" || text=\"说点什么...\" || text=\"说点什么\"][visibleToUser=true]"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updateUrl": "https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v7-20261232.json5"
+}
