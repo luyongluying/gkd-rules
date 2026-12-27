@@ -9,13 +9,13 @@
 **主链接（推荐，直接复制）：**
 
 ```text
-https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v3-20261228.json5
+https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v4-20261229.json5
 ```
 
 **备用加速链接（主链接下载慢或打不开时用）：**
 
 ```text
-https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v3-20261228.json5
+https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v4-20261229.json5
 ```
 
 ---
@@ -46,14 +46,14 @@ https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v3-20261228.json5
 
 ## 四、包含哪些规则
 
-**抖音（com.ss.android.ugc.aweme）共 6 组（v3 提速版）**
+**抖音（com.ss.android.ugc.aweme）共 6 组（v4 等读秒重试版）**
 
 1. 开屏广告-跳过：识别「跳过」按钮直接点掉；
 2. 信息流广告-上滑划走：识别「广告 /（推广）/ 付费免广告 / 秒后可继续看下一集」后自动上滑；
 3. 广告反馈问卷-上滑：遇到「你认为这个内容是【广告】吗？」自动划走；
 4. 广告弹窗-关闭：识别「关闭广告 / 跳过广告 / 小尺寸关闭按钮」；
 5. 短剧插播广告-推广按钮上滑：识别「了解详情 / 查看详情 / 立即下载 / 立即咨询」等推广按钮后自动上滑——专门解决「天翼云」这类**没有跳过按钮、没有倒计时**的全屏广告；
-6. 短剧插播-上滑提示秒划（v3 新增，快速查询）：识别底部「上滑继续观看 / 上滑继续看 / 下滑继续观看」提示立即上滑——解决只有种草文案、没有广告按钮的软广（如攀冰冲锋衣那类视频），触发冷却缩至 1 秒、滑动 250 毫秒，响应更快。
+6. 短剧插播-上滑提示秒划（v4 等读秒重试，快速查询）：识别底部「上滑继续观看 / 上滑继续看 / 下滑继续观看」提示后，延迟 1.2 秒开始从屏幕 70% 滑到 30%（200 毫秒），每 1.5 秒重试一次、最多 6 次（约 9 秒），等广告强制读秒结束那一刻把广告划走——解决五粮液/攀冰冲锋衣这类无跳过按钮、读秒结束前上滑无效的全屏软广。
 
 **黄果剧场（com.example.swift）共 3 组**
 
@@ -85,6 +85,6 @@ https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v3-20261228.json5
 
 | 文件 | 用途 |
 | --- | --- |
-| gkd-v3-20261228.json5 | **主订阅文件（v3）**，上面订阅链接指向它 |
+| gkd-v4-20261229.json5 | **主订阅文件（v3）**，上面订阅链接指向它 |
 | gkd.json5 / gkd.json | 同一份规则的备用副本 |
 | README.md | 本使用说明 |
