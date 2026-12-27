@@ -1,5 +1,5 @@
 {
-  "id": "local-douyin-huangguo",
+  "id": 20261227,
   "name": "抖音黄果去广告",
   "version": 1,
   "globalGroups": [
@@ -234,5 +234,7 @@
         }
       ]
     }
-  ]
+  ],
+  "author": "luyongluying",
+  "updateUrl": "https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5"
 }
