@@ -1,7 +1,7 @@
 {
   "id": 20261227,
   "name": "抖音黄果去广告",
-  "version": 1,
+  "version": 2,
   "globalGroups": [
     {
       "key": 1001,
@@ -229,6 +229,31 @@
                 "duration": 300
               },
               "matches": "[text=\"广告\" || text=\"推广\"][visibleToUser=true][width<200][height<100]"
+            }
+          ]
+        },
+        {
+          "key": 6,
+          "name": "短剧插播-上滑提示划走",
+          "fastQuery": false,
+          "actionCd": 2500,
+          "actionMaximum": 2,
+          "resetMatch": "match",
+          "rules": [
+            {
+              "key": 1,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.78"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight*0.22"
+                },
+                "duration": 300
+              },
+              "matches": "[text^=\"上滑继续观看\" || text^=\"上滑继续看\" || text^=\"下滑继续观看\"][visibleToUser=true]"
             }
           ]
         }
