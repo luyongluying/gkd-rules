@@ -1,6 +1,6 @@
 # 抖音黄果去广告 · GKD 订阅使用说明
 
-以最初稳定的备份规则为基准，只新增一个可单独关闭的补充规则组；其余规则一字未改。
+以最初稳定的备份规则为基准，只新增一个可单独关闭的补充规则组，并给所有抖音规则加上评论区排除；其余规则参数一字未改。
 
 ---
 
@@ -9,13 +9,13 @@
 **推荐（加速链接，手机实测下载稳定）：**
 
 ```text
-https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v6-20261231.json5
+https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd-v7b-20261232.json5
 ```
 
 **GitHub 原始链接：**
 
 ```text
-https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v6-20261231.json5
+https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v7b-20261232.json5
 ```
 
 ---
@@ -53,6 +53,8 @@ https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v6-20261231.js
 
 **第 5 组：补充-短剧广告上滑（可单独关）**
 
+**v7 修复：点开评论区不会再误跳**——所有抖音上滑/关闭规则都加了评论区界面排除（识别「善语结善缘，恶言伤人心」「全部评论」「说点什么」「条评论」等评论面板特征），评论区打开时一律不执行任何动作。
+
 在保留原版手感的基础上，只补了 4 条明确广告特征：「上滑继续观看短剧」「查看详情」「了解详情」「直播间同价」，参数沿用原版（2000ms 冷却、最多 2 次、上滑 78%→22% / 300ms，不延迟、不反复重试）。
 
 > 如果这一组影响了正常刷剧，打开 GKD →「应用」→ 抖音 → 只把「补充-短剧广告上滑」这一组关掉即可，前 4 组不受影响。
@@ -81,7 +83,7 @@ https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v6-20261231.js
 
 | 文件 | 用途 |
 | --- | --- |
-| gkd-v6-20261231.json5 | **当前主订阅文件（恢复备份基准版）** |
+| gkd-v7b-20261232.json5 | **当前主订阅文件（恢复备份基准版）** |
 | gkd-v5-20261230.json5 / gkd-v4-20261229.json5 | 历史版本备份 |
 | gkd-sub.json5 / gkd.json5 / gkd.json | 同步副本 |
 | README.md | 本使用说明 |
