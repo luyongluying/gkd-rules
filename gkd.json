@@ -1,7 +1,7 @@
 {
-  "id": 20261230,
+  "id": 20261231,
   "name": "抖音黄果去广告",
-  "version": 5,
+  "version": 1,
   "globalGroups": [
     {
       "key": 1001,
@@ -100,7 +100,7 @@
         {
           "key": 2,
           "name": "信息流广告-上滑划走",
-          "fastQuery": false,
+          "fastQuery": true,
           "actionCd": 1500,
           "actionMaximum": 2,
           "resetMatch": "match",
@@ -179,11 +179,10 @@
         },
         {
           "key": 5,
-          "name": "短剧插播广告-推广按钮上滑",
+          "name": "补充-短剧广告上滑（可单独关）",
           "fastQuery": true,
-          "actionCd": 1500,
-          "actionDelay": 800,
-          "actionMaximum": 5,
+          "actionCd": 2000,
+          "actionMaximum": 2,
           "resetMatch": "match",
           "rules": [
             {
@@ -191,182 +190,65 @@
               "swipeArg": {
                 "start": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
+                  "y": "screenHeight*0.78"
                 },
                 "end": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
+                  "y": "screenHeight*0.22"
                 },
-                "duration": 200
+                "duration": 300
               },
-              "matches": "[text=\"查看详情\"][visibleToUser=true]"
+              "matches": "[text=\"上滑继续观看短剧\"][visibleToUser=true]"
             },
             {
               "key": 2,
               "swipeArg": {
                 "start": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
+                  "y": "screenHeight*0.78"
                 },
                 "end": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
+                  "y": "screenHeight*0.22"
                 },
-                "duration": 200
+                "duration": 300
               },
-              "matches": "[text=\"了解详情\"][visibleToUser=true]"
+              "matches": "[text=\"查看详情\"][visibleToUser=true]"
             },
             {
               "key": 3,
               "swipeArg": {
                 "start": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
+                  "y": "screenHeight*0.78"
                 },
                 "end": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
+                  "y": "screenHeight*0.22"
                 },
-                "duration": 200
+                "duration": 300
               },
-              "matches": "[text=\"立即下载\"][visibleToUser=true]"
+              "matches": "[text=\"了解详情\"][visibleToUser=true]"
             },
             {
               "key": 4,
               "swipeArg": {
                 "start": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
+                  "y": "screenHeight*0.78"
                 },
                 "end": {
                   "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
+                  "y": "screenHeight*0.22"
                 },
-                "duration": 200
-              },
-              "matches": "[desc=\"查看详情\"][clickable=true]"
-            },
-            {
-              "key": 5,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[desc=\"了解详情\"][clickable=true]"
-            },
-            {
-              "key": 6,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[text*=\"查看详情\"][visibleToUser=true][height<200]"
-            },
-            {
-              "key": 7,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
+                "duration": 300
               },
               "matches": "[text*=\"直播间同价\"][visibleToUser=true]"
-            },
-            {
-              "key": 8,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[text*=\"好评率\"][visibleToUser=true]"
             }
           ]
-        },
-        {
-          "key": 6,
-          "name": "短剧插播-上滑提示秒划",
-          "fastQuery": true,
-          "actionCd": 1500,
-          "actionMaximum": 6,
-          "resetMatch": "match",
-          "rules": [
-            {
-              "key": 1,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[text^=\"上滑继续观看\"][visibleToUser=true]"
-            },
-            {
-              "key": 2,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[text^=\"上滑继续看\"][visibleToUser=true]"
-            },
-            {
-              "key": 3,
-              "swipeArg": {
-                "start": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.7"
-                },
-                "end": {
-                  "x": "screenWidth/2",
-                  "y": "screenHeight*0.3"
-                },
-                "duration": 200
-              },
-              "matches": "[text^=\"下滑继续观看\"][visibleToUser=true]"
-            }
-          ],
-          "actionDelay": 1200
         }
       ]
     }
   ],
-  "author": "luyongluying",
-  "updateUrl": "https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v5-20261230.json5"
+  "updateUrl": "https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd-v6-20261231.json5"
 }
