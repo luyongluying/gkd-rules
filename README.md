@@ -1,6 +1,6 @@
-# 无噪 · GKD 合并订阅（通用去广告 + 抖音短剧广告自动跳过）
+# 清欢 · GKD 合并订阅（通用去广告 + 抖音短剧广告自动跳过）
 
-这份订阅叫「**无噪**」。以 **oklazeno/gkd-subscription**（原「oklazeno的懒人GKD订阅」，1036 个应用）为主体，把 **Alone-show 的抖音短剧广告自动跳过** 规则并入抖音应用下。除新增的那一条抖音分组、订阅名（改为「无噪」）、作者字段（`author` 改为 `luyongluying`）与版本号（1 → 3）外，其余配置一字未改。**支持跳过的应用完整清单在文末第九节（共 1036 个应用 + 3 个全局组）。**
+这份订阅叫「**清欢**」（取自苏轼「人间有味是清欢」）。以 **oklazeno/gkd-subscription**（原「oklazeno的懒人GKD订阅」，1036 个应用）为主体，把 **Alone-show 的抖音短剧广告自动跳过** 规则并入抖音应用下。除新增的那一条抖音分组、订阅名（改为「清欢」）、作者字段（`author` 改为 `luyongluying`）与版本号（1 → 4）外，其余配置一字未改。**支持跳过的应用完整清单在文末第九节（共 1036 个应用 + 3 个全局组）。**
 
 > 订阅 `id` 仍为 `72`，只是换了名字、作者署名、升了版本：老用户更新后原来各分组的开关状态会保留，不用重新配置。
 
@@ -38,7 +38,7 @@ https://github.com/luyongluying/gkd-rules
 
 | 来源 | 内容 | 合并时是否改动 |
 | --- | --- | --- |
-| oklazeno/gkd-subscription（`id: 72`，源 `version: 1`） | 1036 个应用的规则、3 个全局组（开屏广告-全局等）、11 个分类 | 规则未改动，逐字段与源文件一致；仅订阅名改为「无噪」、`author` 改为 `luyongluying`、`version` 1 → 3 |
+| oklazeno/gkd-subscription（`id: 72`，源 `version: 1`） | 1036 个应用的规则、3 个全局组（开屏广告-全局等）、11 个分类 | 规则未改动，逐字段与源文件一致；仅订阅名改为「清欢」、`author` 改为 `luyongluying`、`version` 1 → 4 |
 | Alone-show/gkd-douyin-playlet-ad-skip（`id: 20261207`，`version: 2`） | 抖音单条规则组「短剧/合集广告结束后自动滑动下一集」（2 条滑动规则） | 仅分组 `key` 由 `41` 改为 `1001`，其余字段与注释原样保留 |
 
 **为什么只动了新增分组的 key：** 主订阅的抖音（`com.ss.android.ugc.aweme`）已经占用了分组 key `0`～`42`，其中 `41` 是「全屏广告-低价秒杀券弹窗」。两个分组同 key 会共用同一个开关状态、互相覆盖，所以把并入的分组改成空闲的 `1001`。这不会影响规则匹配和触发。
@@ -51,7 +51,7 @@ https://github.com/luyongluying/gkd-rules
 
 1. 打开 **GKD** → 底部「**订阅**」；
 2. 点右下角「**＋**」→「**添加订阅**」（或从剪贴板导入）；
-3. 粘贴上面的 **jsDelivr** 订阅链接 → 确定，等它下载并解析出「**无噪**」；
+3. 粘贴上面的 **jsDelivr** 订阅链接 → 确定，等它下载并解析出「**清欢**」；
 4. 在订阅列表里把这份订阅的开关打开（弹出耗电提示时点「仍然启用」）；
 5. **把其他旧订阅关掉**：
    - 如果你之前装过 oklazeno 原版订阅：它和本订阅 `id` 相同，务必关闭或删除原版，只留这一份；
@@ -102,7 +102,7 @@ https://github.com/luyongluying/gkd-rules
 
 本订阅保留了两个来源的检查更新配置：
 
-- `checkUpdateUrl: './gkd.version.json5'`（相对路径，会解析到本仓库的 [`gkd.version.json5`](./gkd.version.json5)，当前为 `{"id":72,"version":3}`）；
+- `checkUpdateUrl: './gkd.version.json5'`（相对路径，会解析到本仓库的 [`gkd.version.json5`](./gkd.version.json5)，当前为 `{"id":72,"version":4}`）；
 - `updateUrl` / `supportUri` 指向 Alone-show 原仓库。
 
 更新步骤：改完 `gkd.json5` 后，把 `gkd.json5` 顶部的 `version` 和 `gkd.version.json5` 里的 `version` 一起加 1，再提交；手机 GKD 在订阅详情右上角时钟图标手动检查更新，或等自动检查。订阅名与 `id` 尽量不要再动，`id` 变了会被 GKD 当成一份新订阅、丢掉已有的开关状态。
@@ -113,8 +113,8 @@ https://github.com/luyongluying/gkd-rules
 
 | 文件 | 用途 |
 | --- | --- |
-| `gkd.json5` | **主订阅文件**（订阅名「无噪」，作者 `luyongluying`，`id: 72`，`version: 3`），填进 GKD 的就是这个链接 |
-| `gkd.version.json5` | 版本检查文件，`{"id":72,"version":3}` |
+| `gkd.json5` | **主订阅文件**（订阅名「清欢」，作者 `luyongluying`，`id: 72`，`version: 4`），填进 GKD 的就是这个链接 |
+| `gkd.version.json5` | 版本检查文件，`{"id":72,"version":4}` |
 | `README.md` | 本说明 |
 
 ---
