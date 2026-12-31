@@ -8,22 +8,22 @@
 
 ## 一、订阅链接
 
-**推荐（jsDelivr 加速，手机直接填这个）：**
+**推荐（gh-proxy 加速，实时返回最新版「清欢」，手机直接填这个）：**
+
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
+```
+
+**jsDelivr 加速（备用；节点缓存有滞后，改名或更新后没变化时请换上面那条）：**
 
 ```text
 https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd.json5
 ```
 
-**GitHub 原始链接（备用）：**
+**GitHub 原始链接（备用，需能直连 raw.githubusercontent.com）：**
 
 ```text
 https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
-```
-
-**gh-proxy 加速（前两个打不开时用）：**
-
-```text
-https://gh-proxy.com/https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
 ```
 
 **仓库主页：**
@@ -51,7 +51,8 @@ https://github.com/luyongluying/gkd-rules
 
 1. 打开 **GKD** → 底部「**订阅**」；
 2. 点右下角「**＋**」→「**添加订阅**」（或从剪贴板导入）；
-3. 粘贴上面的 **jsDelivr** 订阅链接 → 确定，等它下载并解析出「**清欢**」；
+3. 粘贴上面「**推荐（gh-proxy 加速）**」那条订阅链接 → 确定，等它下载并解析出「**清欢**」；
+   - 如果你的 GKD 之前已经用 jsDelivr 链接添加过，名字或版本没跟着变，是 jsDelivr 节点缓存滞后：把原订阅删掉重新粘贴上面第一条链接即可，规则与开关状态在订阅内按分组 key 保存，重新添加后照旧生效。
 4. 在订阅列表里把这份订阅的开关打开（弹出耗电提示时点「仍然启用」）；
 5. **把其他旧订阅关掉**：
    - 如果你之前装过 oklazeno 原版订阅：它和本订阅 `id` 相同，务必关闭或删除原版，只留这一份；
