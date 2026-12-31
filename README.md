@@ -8,22 +8,22 @@
 
 ## 一、订阅链接
 
-**推荐（gh-proxy 加速，实时返回最新版「清欢」，手机直接填这个）：**
+**① 立刻可用（jsDelivr 固定版本标签 `@v4`，已实测解析出「清欢」v4，手机直接填这个）：**
+
+```text
+https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@v4/gkd.json5
+```
+
+**② 跟着仓库更新（gh-proxy 加速，实时返回 main 最新版）：**
 
 ```text
 https://gh-proxy.com/https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
 ```
 
-**jsDelivr 加速（备用；节点缓存有滞后，改名或更新后没变化时请换上面那条）：**
+**③ jsDelivr 跟随 main（备用；分支缓存可能滞后，改名/更新后没变化时改用 ① 或 ②）：**
 
 ```text
 https://cdn.jsdelivr.net/gh/luyongluying/gkd-rules@main/gkd.json5
-```
-
-**GitHub 原始链接（备用，需能直连 raw.githubusercontent.com）：**
-
-```text
-https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
 ```
 
 **仓库主页：**
@@ -31,6 +31,10 @@ https://raw.githubusercontent.com/luyongluying/gkd-rules/main/gkd.json5
 ```text
 https://github.com/luyongluying/gkd-rules
 ```
+
+> 说明：`raw.githubusercontent.com` 直链在国内多数网络下无法访问，已从推荐里去掉，不要再填那条。
+> ① 的 `@v4` 是固定版本标签，内容锁定为清欢 v4，不会自动跨版本更新；需要自动更新用 ② 或 ③。
+> ② 若偶发下载超时，重试一次即可；③ 的 CDN 节点缓存刷新后同样是最新。
 
 ---
 
@@ -51,8 +55,8 @@ https://github.com/luyongluying/gkd-rules
 
 1. 打开 **GKD** → 底部「**订阅**」；
 2. 点右下角「**＋**」→「**添加订阅**」（或从剪贴板导入）；
-3. 粘贴上面「**推荐（gh-proxy 加速）**」那条订阅链接 → 确定，等它下载并解析出「**清欢**」；
-   - 如果你的 GKD 之前已经用 jsDelivr 链接添加过，名字或版本没跟着变，是 jsDelivr 节点缓存滞后：把原订阅删掉重新粘贴上面第一条链接即可，规则与开关状态在订阅内按分组 key 保存，重新添加后照旧生效。
+3. 粘贴上面「**① 立刻可用（`@v4`）**」或「**② gh-proxy**」的链接 → 确定，等它下载并解析出「**清欢**」（小字 `luyongluying v4`）；
+   - 之前用 `@main` 链接添加过、名字/版本没跟着变的，是 jsDelivr 分支缓存滞后：把原订阅删掉，改用 ① 或 ② 的链接重新添加即可，规则与开关状态按分组 key 保存，重新添加后照旧生效。
 4. 在订阅列表里把这份订阅的开关打开（弹出耗电提示时点「仍然启用」）；
 5. **把其他旧订阅关掉**：
    - 如果你之前装过 oklazeno 原版订阅：它和本订阅 `id` 相同，务必关闭或删除原版，只留这一份；
